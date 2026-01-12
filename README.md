@@ -1,5 +1,7 @@
 # 💫 About Me:
-I have over 9 years of experience in mobile application development and am currently working as a Team Lead at TatvaSoft.
+I have over 9 years of experience in mobile application development and am currently working as a Team Lead at TatvaSoft. For the past 6 years, I have been specializing in React Native, successfully delivering multiple projects on time and within budget. I am passionate about building high-quality mobile solutions and continuously improving my technical and leadership skills.
+
+Outside of work, I enjoy traveling and making meaningful connections with people from different cultures and backgrounds. I believe that both professional growth and personal experiences contribute to becoming a better version of myself every day.
 
 
 ## 🌐 Socials:
